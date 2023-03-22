@@ -18,8 +18,8 @@ async def convert(input_asset_path, output_asset_path):
         detailed_status_error_string = task.get_error_message()
 
 parser = argparse.ArgumentParser(
-                    prog='convert2usd',
-                    description='Converts OBJ files to USD format')
+    prog='convert2usd',
+    description='Converts OBJ files to USD format')
 parser.add_argument('path', help='path to file or directory')
 args = parser.parse_args()
 

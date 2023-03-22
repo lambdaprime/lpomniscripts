@@ -33,6 +33,5 @@ config_path = "${root}/docs/docs.toml"
 
 
 [repo_docs.kit]
-extensions = [
-]
+extensions = []
 

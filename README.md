@@ -16,7 +16,7 @@
 # Usage
 
 ```
-./lp.omniscripts.sh --exec "scripts/<SCRIPT_NAME> <ARGS>"
+./lp.omniscripts.<SCRIPT_NAME>.sh <ARGS>"
 ```
 
 Where:
